@@ -1,0 +1,31 @@
+body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.custom-card {
+    width: 100%;
+    max-width: 400px;
+    border: none;
+    border-radius: 20px;
+}
+
+.result-area {
+    background-color: #f8f9fa;
+    border: 2px dashed #dee2e6;
+}
+
+#pResultado {
+    margin: 0;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: #0062ff;
+    border: none;
+    transition: transform 0.2s;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    background-color: #0052d9;
+}
